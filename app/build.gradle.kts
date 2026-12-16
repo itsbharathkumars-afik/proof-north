@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "app.liquorcompass"
+    namespace = "app.proofnorth"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "app.liquorcompass"
+        applicationId = "app.proofnorth"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

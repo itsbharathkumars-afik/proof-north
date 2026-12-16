@@ -1,4 +1,4 @@
-package app.liquorcompass.util
+package app.proofnorth.util
 
 import java.text.NumberFormat
 import java.util.Locale

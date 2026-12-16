@@ -1,4 +1,4 @@
-package app.liquorcompass
+package app.proofnorth
 
 import android.graphics.Color
 import android.os.Bundle
@@ -7,8 +7,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import app.liquorcompass.ui.CompassScreen
-import app.liquorcompass.ui.theme.LiquorCompassTheme
+import app.proofnorth.ui.CompassScreen
+import app.proofnorth.ui.theme.ProofNorthTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
         // A compass is glanced at while walking; don't let the screen sleep.
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         setContent {
-            LiquorCompassTheme {
+            ProofNorthTheme {
                 CompassScreen()
             }
         }

@@ -1,6 +1,6 @@
-package app.liquorcompass
+package app.proofnorth
 
-import app.liquorcompass.util.Geo
+import app.proofnorth.util.Geo
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

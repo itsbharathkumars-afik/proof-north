@@ -1,4 +1,4 @@
-package app.liquorcompass.data
+package app.proofnorth.data
 
 import org.json.JSONArray
 import org.json.JSONObject

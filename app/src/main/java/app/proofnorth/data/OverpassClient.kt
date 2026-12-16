@@ -1,4 +1,4 @@
-package app.liquorcompass.data
+package app.proofnorth.data
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -42,7 +42,7 @@ class OverpassClient(
             conn.readTimeout = 40_000
             conn.doOutput = true
             conn.setRequestProperty("Content-Type", "application/x-www-form-urlencoded")
-            conn.setRequestProperty("User-Agent", "LiquorCompass/1.0 (Android)")
+            conn.setRequestProperty("User-Agent", "ProofNorth/1.0 (Android)")
             conn.outputStream.use { it.write(("data=" + URLEncoder.encode(query, "UTF-8")).toByteArray()) }
             val code = conn.responseCode
             if (code != HttpURLConnection.HTTP_OK) throw IOException("HTTP $code")

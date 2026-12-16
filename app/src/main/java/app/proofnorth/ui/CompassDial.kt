@@ -1,4 +1,4 @@
-package app.liquorcompass.ui
+package app.proofnorth.ui
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.Canvas
@@ -22,11 +22,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import app.liquorcompass.ui.theme.AlignGreen
-import app.liquorcompass.ui.theme.Amber
-import app.liquorcompass.ui.theme.DialMuted
-import app.liquorcompass.ui.theme.DialText
-import app.liquorcompass.ui.theme.NorthRed
+import app.proofnorth.ui.theme.AlignGreen
+import app.proofnorth.ui.theme.Amber
+import app.proofnorth.ui.theme.DialMuted
+import app.proofnorth.ui.theme.DialText
+import app.proofnorth.ui.theme.NorthRed
 import kotlin.math.cos
 import kotlin.math.sin
 

@@ -1,4 +1,4 @@
-package app.liquorcompass.ui
+package app.proofnorth.ui
 
 import android.app.Application
 import android.content.Context
@@ -8,17 +8,17 @@ import android.location.Location
 import android.os.SystemClock
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import app.liquorcompass.data.Store
-import app.liquorcompass.data.StoreCache
-import app.liquorcompass.data.StoreRepository
-import app.liquorcompass.data.covers
-import app.liquorcompass.data.nearestTo
-import app.liquorcompass.sensors.CompassReading
-import app.liquorcompass.sensors.CompassSensor
-import app.liquorcompass.sensors.LocationTracker
-import app.liquorcompass.sensors.NetworkMonitor
-import app.liquorcompass.util.DistanceUnit
-import app.liquorcompass.util.Geo
+import app.proofnorth.data.Store
+import app.proofnorth.data.StoreCache
+import app.proofnorth.data.StoreRepository
+import app.proofnorth.data.covers
+import app.proofnorth.data.nearestTo
+import app.proofnorth.sensors.CompassReading
+import app.proofnorth.sensors.CompassSensor
+import app.proofnorth.sensors.LocationTracker
+import app.proofnorth.sensors.NetworkMonitor
+import app.proofnorth.util.DistanceUnit
+import app.proofnorth.util.Geo
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job

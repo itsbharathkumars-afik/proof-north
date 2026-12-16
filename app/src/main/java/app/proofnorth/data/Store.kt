@@ -1,6 +1,6 @@
-package app.liquorcompass.data
+package app.proofnorth.data
 
-import app.liquorcompass.util.Geo
+import app.proofnorth.util.Geo
 
 data class Store(
     val id: String,

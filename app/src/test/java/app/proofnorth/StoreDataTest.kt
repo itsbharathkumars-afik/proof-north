@@ -1,13 +1,13 @@
-package app.liquorcompass
+package app.proofnorth
 
-import app.liquorcompass.data.CachedArea
-import app.liquorcompass.data.DEFAULT_STORE_NAME
-import app.liquorcompass.data.Store
-import app.liquorcompass.data.StoreCache
-import app.liquorcompass.data.StoreCacheCodec
-import app.liquorcompass.data.covers
-import app.liquorcompass.data.nearestTo
-import app.liquorcompass.data.parseOverpass
+import app.proofnorth.data.CachedArea
+import app.proofnorth.data.DEFAULT_STORE_NAME
+import app.proofnorth.data.Store
+import app.proofnorth.data.StoreCache
+import app.proofnorth.data.StoreCacheCodec
+import app.proofnorth.data.covers
+import app.proofnorth.data.nearestTo
+import app.proofnorth.data.parseOverpass
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

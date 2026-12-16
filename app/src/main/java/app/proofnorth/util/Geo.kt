@@ -1,4 +1,4 @@
-package app.liquorcompass.util
+package app.proofnorth.util
 
 import kotlin.math.asin
 import kotlin.math.atan2

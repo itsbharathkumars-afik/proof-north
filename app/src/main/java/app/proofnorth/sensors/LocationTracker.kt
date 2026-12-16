@@ -1,4 +1,4 @@
-package app.liquorcompass.sensors
+package app.proofnorth.sensors
 
 import android.Manifest
 import android.annotation.SuppressLint

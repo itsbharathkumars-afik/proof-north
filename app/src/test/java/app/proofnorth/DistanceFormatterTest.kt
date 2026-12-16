@@ -1,8 +1,8 @@
-package app.liquorcompass
+package app.proofnorth
 
-import app.liquorcompass.util.DistanceFormatter
-import app.liquorcompass.util.DistanceUnit
-import app.liquorcompass.util.FormattedDistance
+import app.proofnorth.util.DistanceFormatter
+import app.proofnorth.util.DistanceUnit
+import app.proofnorth.util.FormattedDistance
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.util.Locale

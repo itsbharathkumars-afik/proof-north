@@ -1,4 +1,4 @@
-package app.liquorcompass.ui.theme
+package app.proofnorth.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
@@ -28,6 +28,6 @@ private val Scheme = darkColorScheme(
 )
 
 @Composable
-fun LiquorCompassTheme(content: @Composable () -> Unit) {
+fun ProofNorthTheme(content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = Scheme, content = content)
 }

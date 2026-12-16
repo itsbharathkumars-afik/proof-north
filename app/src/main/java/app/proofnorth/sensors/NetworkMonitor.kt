@@ -1,4 +1,4 @@
-package app.liquorcompass.sensors
+package app.proofnorth.sensors
 
 import android.content.Context
 import android.net.ConnectivityManager

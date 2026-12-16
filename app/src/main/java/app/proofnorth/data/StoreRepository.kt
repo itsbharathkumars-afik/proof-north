@@ -1,7 +1,7 @@
-package app.liquorcompass.data
+package app.proofnorth.data
 
 import android.content.Context
-import app.liquorcompass.util.Geo
+import app.proofnorth.util.Geo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

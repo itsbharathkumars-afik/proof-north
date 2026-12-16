@@ -1,4 +1,4 @@
-package app.liquorcompass.ui
+package app.proofnorth.ui
 
 import android.Manifest
 import android.content.Intent
@@ -59,12 +59,12 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import app.liquorcompass.data.StoreRepository
-import app.liquorcompass.ui.theme.AlignGreen
-import app.liquorcompass.ui.theme.Amber
-import app.liquorcompass.util.DistanceFormatter
-import app.liquorcompass.util.DistanceUnit
-import app.liquorcompass.util.Geo
+import app.proofnorth.data.StoreRepository
+import app.proofnorth.ui.theme.AlignGreen
+import app.proofnorth.ui.theme.Amber
+import app.proofnorth.util.DistanceFormatter
+import app.proofnorth.util.DistanceUnit
+import app.proofnorth.util.Geo
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
@@ -111,7 +111,7 @@ fun CompassScreen(viewModel: CompassViewModel = viewModel()) {
             when {
                 !state.permissionGranted -> Prompt(
                     title = "Location needed",
-                    text = "Liquor Compass uses your phone's built-in GPS to point you to the nearest " +
+                    text = "Proof North uses your phone's built-in GPS to point you to the nearest " +
                         "liquor store. Your position is only sent to OpenStreetMap's Overpass service " +
                         "to look up nearby stores.",
                     primary = "Allow location" to requestPermission,

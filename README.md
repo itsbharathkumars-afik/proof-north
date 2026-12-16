@@ -1,6 +1,6 @@
-# Liquor Compass (Android)
+# Proof North (Android)
 
-A compass that points to the nearest liquor store and shows how far away it is. Nothing else.
+A compass that points to the nearest liquor store and shows how far away it is. Nothing else. *Proof* for alcohol strength, *North* for the compass.
 
 - **Distance**: Auto (m below 1 km, then km), or fixed ft / m / km. Use the selector, or tap the number to cycle. The choice is saved.
 - **Compass**: a real compass card that turns with the phone (N always points north), plus a needle pointing at the store. The needle turns green and the phone vibrates when you face the store (within ±10°). Corrected from magnetic to true north on the device.
